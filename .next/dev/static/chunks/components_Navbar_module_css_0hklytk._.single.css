@@ -1,0 +1,174 @@
+/* [project]/components/Navbar.module.css [client] (css) */
+.Navbar-module__nuAbfa__nav {
+  z-index: 1000;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 4rem;
+  transition: all .4s;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Navbar-module__nuAbfa__nav.Navbar-module__nuAbfa__scrolled {
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  background: #050a0ed9;
+  border-bottom: 1px solid #00d4ff1a;
+  padding: .9rem 4rem;
+}
+
+.Navbar-module__nuAbfa__logo {
+  font-family: var(--font-mono);
+  letter-spacing: -.02em;
+  align-items: center;
+  gap: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+}
+
+.Navbar-module__nuAbfa__bracket {
+  color: var(--accent-cyan);
+}
+
+.Navbar-module__nuAbfa__name {
+  color: var(--text-primary);
+}
+
+.Navbar-module__nuAbfa__dot {
+  color: var(--accent-green);
+}
+
+.Navbar-module__nuAbfa__links {
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+  display: flex;
+}
+
+.Navbar-module__nuAbfa__link {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  letter-spacing: .05em;
+  font-size: .8rem;
+  font-weight: 400;
+  text-decoration: none;
+  transition: all .3s;
+  position: relative;
+}
+
+.Navbar-module__nuAbfa__link:after {
+  content: "";
+  background: var(--accent-cyan);
+  width: 0;
+  height: 1px;
+  box-shadow: var(--glow-cyan);
+  transition: width .3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.Navbar-module__nuAbfa__link:hover, .Navbar-module__nuAbfa__link.Navbar-module__nuAbfa__active {
+  color: var(--accent-cyan);
+}
+
+.Navbar-module__nuAbfa__link:hover:after, .Navbar-module__nuAbfa__link.Navbar-module__nuAbfa__active:after {
+  width: 100%;
+}
+
+.Navbar-module__nuAbfa__prefix {
+  color: var(--text-muted);
+  font-size: .7rem;
+}
+
+.Navbar-module__nuAbfa__cta {
+  font-family: var(--font-mono);
+  color: var(--bg-primary);
+  background: var(--accent-cyan);
+  letter-spacing: .02em;
+  border-radius: 4px;
+  padding: .45rem 1.1rem;
+  font-size: .8rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.Navbar-module__nuAbfa__cta:hover {
+  color: var(--accent-cyan);
+  border: 1px solid var(--accent-cyan);
+  background: none;
+  box-shadow: 0 0 15px #00d4ff66, inset 0 0 15px #00d4ff1a;
+}
+
+.Navbar-module__nuAbfa__burger {
+  cursor: none;
+  background: none;
+  border: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+  display: none;
+}
+
+.Navbar-module__nuAbfa__burger span {
+  background: var(--accent-cyan);
+  width: 22px;
+  height: 1.5px;
+  transition: all .3s;
+  display: block;
+}
+
+.Navbar-module__nuAbfa__burgerOpen span:first-child {
+  transform: translateY(6.5px)rotate(45deg);
+}
+
+.Navbar-module__nuAbfa__burgerOpen span:nth-child(2) {
+  opacity: 0;
+}
+
+.Navbar-module__nuAbfa__burgerOpen span:nth-child(3) {
+  transform: translateY(-6.5px)rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  .Navbar-module__nuAbfa__nav {
+    padding: 1rem 1.5rem;
+  }
+
+  .Navbar-module__nuAbfa__nav.Navbar-module__nuAbfa__scrolled {
+    padding: .8rem 1.5rem;
+  }
+
+  .Navbar-module__nuAbfa__burger {
+    display: flex;
+  }
+
+  .Navbar-module__nuAbfa__links {
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    background: #050a0efa;
+    border-left: 1px solid #00d4ff26;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    width: min(280px, 80vw);
+    height: 100vh;
+    padding: 6rem 2rem 2rem;
+    transition: right .4s cubic-bezier(.4, 0, .2, 1);
+    position: fixed;
+    top: 0;
+    right: -100%;
+  }
+
+  .Navbar-module__nuAbfa__links.Navbar-module__nuAbfa__open {
+    right: 0;
+  }
+}
+
+/*# sourceMappingURL=components_Navbar_module_css_0hklytk._.single.css.map*/

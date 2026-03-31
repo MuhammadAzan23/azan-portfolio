@@ -1,0 +1,250 @@
+.about {
+  padding: 7rem 4rem;
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionLabel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 3.5rem;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+  letter-spacing: 0.1em;
+}
+
+.divider {
+  flex: 0 0 60px;
+  height: 1px;
+  background: rgba(0, 212, 255, 0.3);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.08em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+/* Bio */
+.heading {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.highlight {
+  color: var(--accent-cyan);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.text strong {
+  color: var(--text-primary);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  color: var(--accent-green);
+  font-size: 0.88em;
+}
+
+.cyan {
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+
+/* Education */
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding-left: 0.5rem;
+  border-left: 1px solid rgba(0, 212, 255, 0.15);
+}
+
+.eduItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.eduDot {
+  position: absolute;
+  left: -5px;
+  top: 7px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.6);
+  flex-shrink: 0;
+}
+
+.eduDegree {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.eduSchool {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.eduYear {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-cyan);
+  margin-top: 0.2rem;
+}
+
+/* Right col */
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.statCard {
+  background: rgba(13, 27, 42, 0.8);
+  border: 1px solid rgba(0, 212, 255, 0.12);
+  border-radius: 8px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.statCard:hover {
+  border-color: rgba(0, 212, 255, 0.4);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.08);
+}
+
+.statValue {
+  font-family: var(--font-mono);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+}
+
+/* Cert block */
+.certBlock {
+  background: rgba(13, 27, 42, 0.8);
+  border: 1px solid rgba(0, 212, 255, 0.12);
+  border-radius: 8px;
+  padding: 1.2rem;
+}
+
+.certTitle {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.certItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  line-height: 1.4;
+}
+
+.certItem:last-child {
+  border-bottom: none;
+}
+
+.certIcon {
+  color: var(--accent-green);
+  font-family: var(--font-mono);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Contact info */
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.contactLine {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.82rem;
+  text-decoration: none;
+  color: var(--text-secondary);
+  transition: color 0.3s;
+}
+
+.contactLine:hover {
+  color: var(--accent-cyan);
+}
+
+.contactLine .mono {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  min-width: 60px;
+}
+
+.contactVal {
+  color: var(--text-secondary);
+}
+
+.contactLine:hover .contactVal {
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 900px) {
+  .about { padding: 5rem 1.5rem; }
+  .grid { grid-template-columns: 1fr; gap: 3rem; }
+}

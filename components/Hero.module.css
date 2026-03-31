@@ -1,0 +1,310 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 4rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Radial orbs */
+.orb1 {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.07) 0%, transparent 70%);
+  top: -100px;
+  right: -100px;
+  pointer-events: none;
+  animation: float 8s ease-in-out infinite;
+}
+
+.orb2 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.06) 0%, transparent 70%);
+  bottom: -80px;
+  left: -80px;
+  pointer-events: none;
+  animation: float 10s ease-in-out infinite reverse;
+}
+
+/* Scan line effect */
+.scanLine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.4), transparent);
+  animation: scan 6s linear infinite;
+  pointer-events: none;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Terminal */
+.terminal {
+  background: rgba(10, 21, 32, 0.9);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 60px rgba(0, 212, 255, 0.08), inset 0 1px 0 rgba(255,255,255,0.05);
+  animation: fadeInUp 0.9s ease 0.2s both;
+}
+
+.terminalBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.9rem 1.2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.termTitle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-left: auto;
+  letter-spacing: 0.04em;
+}
+
+.terminalBody {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 200px;
+}
+
+.termLine {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.prompt {
+  color: var(--accent-green);
+  font-size: 1rem;
+}
+
+.cmd {
+  color: var(--text-primary);
+}
+
+.output {
+  color: var(--accent-cyan);
+}
+
+.roleText {
+  color: var(--accent-purple);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.cursor {
+  display: inline-block;
+  width: 9px;
+  height: 1.1em;
+  background: var(--accent-purple);
+  animation: blink 1s step-end infinite;
+  vertical-align: text-bottom;
+}
+
+.cursor2 {
+  display: inline-block;
+  width: 9px;
+  height: 1.1em;
+  background: var(--accent-green);
+  animation: blink 1s step-end infinite 0.5s;
+  vertical-align: text-bottom;
+}
+
+/* Heading */
+.heading {
+  animation: fadeInUp 0.9s ease 0.3s both;
+}
+
+.greeting {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.75rem;
+}
+
+.slash {
+  color: var(--accent-cyan);
+  margin-right: 0.4rem;
+}
+
+.name {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.highlight {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 30px rgba(0, 212, 255, 0.4);
+}
+
+.tagline {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+}
+
+.accent {
+  color: var(--accent-green);
+}
+
+/* Badges */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-cyan);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  padding: 0.3rem 0.75rem;
+  border-radius: 2px;
+  letter-spacing: 0.06em;
+  background: rgba(0, 212, 255, 0.05);
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.btnPrimary {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--accent-cyan);
+  color: var(--bg-primary);
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.02em;
+}
+
+.btnPrimary:hover {
+  background: transparent;
+  color: var(--accent-cyan);
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.35), inset 0 0 25px rgba(0, 212, 255, 0.08);
+  border: 1px solid var(--accent-cyan);
+}
+
+.btnSecondary {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--accent-green);
+  text-decoration: none;
+  padding: 0.73rem 1.5rem;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 255, 136, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btnSecondary:hover {
+  background: rgba(0, 255, 136, 0.08);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.25);
+  border-color: var(--accent-green);
+}
+
+.btnGhost {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  transition: color 0.3s ease;
+  letter-spacing: 0.04em;
+}
+
+.btnGhost:hover {
+  color: var(--accent-cyan);
+}
+
+/* Scroll indicator */
+.scrollIndicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  animation: fadeInUp 1s ease 1s both;
+}
+
+.scrollText {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.12em;
+  writing-mode: horizontal-tb;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--accent-cyan), transparent);
+  animation: pulse-border 2s ease-in-out infinite;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 5rem 1.5rem 4rem;
+  }
+  .content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .terminal {
+    order: -1;
+  }
+  .name {
+    font-size: 2.6rem;
+  }
+}

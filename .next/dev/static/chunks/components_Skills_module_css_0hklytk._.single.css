@@ -1,0 +1,204 @@
+/* [project]/components/Skills.module.css [client] (css) */
+.Skills-module__P7wDQq__skills {
+  padding: 7rem 4rem;
+  position: relative;
+}
+
+.Skills-module__P7wDQq__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.Skills-module__P7wDQq__sectionLabel {
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__num {
+  font-family: var(--font-mono);
+  color: var(--accent-green);
+  letter-spacing: .1em;
+  font-size: .8rem;
+}
+
+.Skills-module__P7wDQq__divider {
+  background: #00ff884d;
+  flex: 0 0 60px;
+  height: 1px;
+}
+
+.Skills-module__P7wDQq__label {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  letter-spacing: .08em;
+  font-size: .75rem;
+}
+
+.Skills-module__P7wDQq__heading {
+  letter-spacing: -.02em;
+  color: var(--text-primary);
+  margin-bottom: 3rem;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 700;
+}
+
+.Skills-module__P7wDQq__highlight {
+  color: var(--accent-green);
+}
+
+.Skills-module__P7wDQq__grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  display: grid;
+}
+
+.Skills-module__P7wDQq__card {
+  background: #0d1b2ab3;
+  border: 1px solid #ffffff0f;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: border-color .3s, box-shadow .3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.Skills-module__P7wDQq__card:before {
+  content: "";
+  background: var(--cat-color);
+  opacity: .5;
+  height: 2px;
+  transition: opacity .3s;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Skills-module__P7wDQq__card:hover {
+  border-color: #ffffff1f;
+  box-shadow: 0 0 30px #0000004d;
+}
+
+.Skills-module__P7wDQq__card:hover:before {
+  opacity: 1;
+}
+
+.Skills-module__P7wDQq__cardHeader {
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__cardDot {
+  border-radius: 50%;
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+}
+
+.Skills-module__P7wDQq__cardTitle {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  letter-spacing: .06em;
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+.Skills-module__P7wDQq__skillsList {
+  flex-direction: column;
+  gap: .9rem;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__skillRow {
+  flex-direction: column;
+  gap: .4rem;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__skillInfo {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__skillName {
+  color: var(--text-secondary);
+  font-size: .82rem;
+}
+
+.Skills-module__P7wDQq__skillLevel {
+  font-family: var(--font-mono);
+  font-size: .72rem;
+  font-weight: 500;
+}
+
+.Skills-module__P7wDQq__barTrack {
+  background: #ffffff0f;
+  border-radius: 2px;
+  height: 3px;
+  overflow: hidden;
+}
+
+.Skills-module__P7wDQq__barFill {
+  border-radius: 2px;
+  height: 100%;
+  transition: width 1.2s cubic-bezier(.4, 0, .2, 1);
+}
+
+.Skills-module__P7wDQq__toolsBlock {
+  background: #0d1b2a80;
+  border: 1px solid #ffffff0f;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.Skills-module__P7wDQq__toolsTitle {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  font-size: .75rem;
+}
+
+.Skills-module__P7wDQq__mono {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+.Skills-module__P7wDQq__toolsList {
+  flex-wrap: wrap;
+  gap: .6rem;
+  display: flex;
+}
+
+.Skills-module__P7wDQq__tool {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  background: #ffffff05;
+  border: 1px solid #ffffff14;
+  border-radius: 3px;
+  padding: .35rem .8rem;
+  font-size: .75rem;
+  transition: all .2s;
+}
+
+.Skills-module__P7wDQq__tool:hover {
+  color: var(--accent-cyan);
+  background: #00d4ff0d;
+  border-color: #00d4ff4d;
+}
+
+@media (max-width: 900px) {
+  .Skills-module__P7wDQq__skills {
+    padding: 5rem 1.5rem;
+  }
+
+  .Skills-module__P7wDQq__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=components_Skills_module_css_0hklytk._.single.css.map*/

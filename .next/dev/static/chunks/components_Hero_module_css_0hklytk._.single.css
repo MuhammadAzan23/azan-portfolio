@@ -1,0 +1,309 @@
+/* [project]/components/Hero.module.css [client] (css) */
+.Hero-module__Z8hQ_W__hero {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 6rem 4rem 4rem;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.Hero-module__Z8hQ_W__orb1 {
+  pointer-events: none;
+  background: radial-gradient(circle, #00d4ff12 0%, #0000 70%);
+  width: 600px;
+  height: 600px;
+  animation: 8s ease-in-out infinite Hero-module__Z8hQ_W__float;
+  position: absolute;
+  top: -100px;
+  right: -100px;
+}
+
+.Hero-module__Z8hQ_W__orb2 {
+  pointer-events: none;
+  background: radial-gradient(circle, #a855f70f 0%, #0000 70%);
+  width: 500px;
+  height: 500px;
+  animation: 10s ease-in-out infinite reverse Hero-module__Z8hQ_W__float;
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+}
+
+.Hero-module__Z8hQ_W__scanLine {
+  pointer-events: none;
+  background: linear-gradient(90deg, #0000, #00d4ff66, #0000);
+  height: 2px;
+  animation: 6s linear infinite Hero-module__Z8hQ_W__scan;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Hero-module__Z8hQ_W__content {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+  animation: .8s forwards Hero-module__Z8hQ_W__fadeInUp;
+  display: grid;
+}
+
+.Hero-module__Z8hQ_W__terminal {
+  background: #0a1520e6;
+  border: 1px solid #00d4ff33;
+  border-radius: 12px;
+  animation: .9s .2s both Hero-module__Z8hQ_W__fadeInUp;
+  overflow: hidden;
+  box-shadow: 0 0 60px #00d4ff14, inset 0 1px #ffffff0d;
+}
+
+.Hero-module__Z8hQ_W__terminalBar {
+  background: #ffffff08;
+  border-bottom: 1px solid #00d4ff1a;
+  align-items: center;
+  gap: 8px;
+  padding: .9rem 1.2rem;
+  display: flex;
+}
+
+.Hero-module__Z8hQ_W__dot {
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+}
+
+.Hero-module__Z8hQ_W__termTitle {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  letter-spacing: .04em;
+  margin-left: auto;
+  font-size: .72rem;
+}
+
+.Hero-module__Z8hQ_W__terminalBody {
+  flex-direction: column;
+  gap: .5rem;
+  min-height: 200px;
+  padding: 1.5rem;
+  display: flex;
+}
+
+.Hero-module__Z8hQ_W__termLine {
+  font-family: var(--font-mono);
+  align-items: center;
+  gap: .6rem;
+  font-size: .88rem;
+  line-height: 1.6;
+  display: flex;
+}
+
+.Hero-module__Z8hQ_W__prompt {
+  color: var(--accent-green);
+  font-size: 1rem;
+}
+
+.Hero-module__Z8hQ_W__cmd {
+  color: var(--text-primary);
+}
+
+.Hero-module__Z8hQ_W__output {
+  color: var(--accent-cyan);
+}
+
+.Hero-module__Z8hQ_W__roleText {
+  color: var(--accent-purple);
+  font-size: .95rem;
+  font-weight: 500;
+}
+
+.Hero-module__Z8hQ_W__cursor {
+  background: var(--accent-purple);
+  vertical-align: text-bottom;
+  width: 9px;
+  height: 1.1em;
+  animation: 1s step-end infinite Hero-module__Z8hQ_W__blink;
+  display: inline-block;
+}
+
+.Hero-module__Z8hQ_W__cursor2 {
+  background: var(--accent-green);
+  vertical-align: text-bottom;
+  width: 9px;
+  height: 1.1em;
+  animation: 1s step-end .5s infinite Hero-module__Z8hQ_W__blink;
+  display: inline-block;
+}
+
+.Hero-module__Z8hQ_W__heading {
+  animation: .9s .3s both Hero-module__Z8hQ_W__fadeInUp;
+}
+
+.Hero-module__Z8hQ_W__greeting {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  letter-spacing: .06em;
+  margin-bottom: .75rem;
+  font-size: .85rem;
+}
+
+.Hero-module__Z8hQ_W__slash {
+  color: var(--accent-cyan);
+  margin-right: .4rem;
+}
+
+.Hero-module__Z8hQ_W__name {
+  letter-spacing: -.03em;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.Hero-module__Z8hQ_W__highlight {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 30px #00d4ff66;
+}
+
+.Hero-module__Z8hQ_W__tagline {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.Hero-module__Z8hQ_W__accent {
+  color: var(--accent-green);
+}
+
+.Hero-module__Z8hQ_W__badges {
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 2rem;
+  display: flex;
+}
+
+.Hero-module__Z8hQ_W__badge {
+  font-family: var(--font-mono);
+  color: var(--accent-cyan);
+  letter-spacing: .06em;
+  background: #00d4ff0d;
+  border: 1px solid #00d4ff4d;
+  border-radius: 2px;
+  padding: .3rem .75rem;
+  font-size: .72rem;
+}
+
+.Hero-module__Z8hQ_W__actions {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  display: flex;
+}
+
+.Hero-module__Z8hQ_W__btnPrimary {
+  font-family: var(--font-mono);
+  background: var(--accent-cyan);
+  color: var(--bg-primary);
+  letter-spacing: .02em;
+  border-radius: 4px;
+  padding: .75rem 1.5rem;
+  font-size: .82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.Hero-module__Z8hQ_W__btnPrimary:hover {
+  color: var(--accent-cyan);
+  border: 1px solid var(--accent-cyan);
+  background: none;
+  box-shadow: 0 0 25px #00d4ff59, inset 0 0 25px #00d4ff14;
+}
+
+.Hero-module__Z8hQ_W__btnSecondary {
+  font-family: var(--font-mono);
+  color: var(--accent-green);
+  background: none;
+  border: 1px solid #0f86;
+  border-radius: 4px;
+  padding: .73rem 1.5rem;
+  font-size: .82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all .3s;
+}
+
+.Hero-module__Z8hQ_W__btnSecondary:hover {
+  border-color: var(--accent-green);
+  background: #00ff8814;
+  box-shadow: 0 0 20px #00ff8840;
+}
+
+.Hero-module__Z8hQ_W__btnGhost {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  letter-spacing: .04em;
+  padding: .5rem .75rem;
+  font-size: .8rem;
+  text-decoration: none;
+  transition: color .3s;
+}
+
+.Hero-module__Z8hQ_W__btnGhost:hover {
+  color: var(--accent-cyan);
+}
+
+.Hero-module__Z8hQ_W__scrollIndicator {
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+  animation: 1s 1s both Hero-module__Z8hQ_W__fadeInUp;
+  display: flex;
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Hero-module__Z8hQ_W__scrollText {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  letter-spacing: .12em;
+  writing-mode: horizontal-tb;
+  font-size: .65rem;
+}
+
+.Hero-module__Z8hQ_W__scrollLine {
+  background: linear-gradient(to bottom, var(--accent-cyan), transparent);
+  width: 1px;
+  height: 50px;
+  animation: 2s ease-in-out infinite Hero-module__Z8hQ_W__pulse-border;
+}
+
+@media (max-width: 900px) {
+  .Hero-module__Z8hQ_W__hero {
+    padding: 5rem 1.5rem 4rem;
+  }
+
+  .Hero-module__Z8hQ_W__content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .Hero-module__Z8hQ_W__terminal {
+    order: -1;
+  }
+
+  .Hero-module__Z8hQ_W__name {
+    font-size: 2.6rem;
+  }
+}
+
+/*# sourceMappingURL=components_Hero_module_css_0hklytk._.single.css.map*/

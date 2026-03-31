@@ -1,0 +1,46 @@
+/* [project]/components/CursorEffect.module.css [client] (css) */
+.CursorEffect-module__z12kFa__dot {
+  background: var(--accent-cyan);
+  pointer-events: none;
+  z-index: 99999;
+  will-change: transform;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  transition: opacity .3s;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 0 0 8px #00d4ffcc;
+}
+
+.CursorEffect-module__z12kFa__ring {
+  pointer-events: none;
+  z-index: 99998;
+  will-change: transform;
+  border: 1px solid #00d4ff80;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  transition: width .3s, height .3s, border-color .3s, opacity .3s;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.CursorEffect-module__z12kFa__ring.CursorEffect-module__z12kFa__expanded {
+  border-color: #00d4ffe6;
+  width: 52px;
+  height: 52px;
+  margin-top: -8px;
+  margin-left: -8px;
+  box-shadow: 0 0 15px #00d4ff33;
+}
+
+@media (hover: none) {
+  .CursorEffect-module__z12kFa__dot, .CursorEffect-module__z12kFa__ring {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=components_CursorEffect_module_css_0hklytk._.single.css.map*/

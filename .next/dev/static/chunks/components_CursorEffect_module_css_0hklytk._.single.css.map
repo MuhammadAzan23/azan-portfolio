@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/components/CursorEffect.module.css"],"sourcesContent":[".dot {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 8px;\n  height: 8px;\n  background: var(--accent-cyan);\n  border-radius: 50%;\n  pointer-events: none;\n  z-index: 99999;\n  transition: opacity 0.3s;\n  box-shadow: 0 0 8px rgba(0, 212, 255, 0.8);\n  will-change: transform;\n}\n\n.ring {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 36px;\n  height: 36px;\n  border: 1px solid rgba(0, 212, 255, 0.5);\n  border-radius: 50%;\n  pointer-events: none;\n  z-index: 99998;\n  transition: width 0.3s ease, height 0.3s ease, border-color 0.3s ease, opacity 0.3s;\n  will-change: transform;\n}\n\n.ring.expanded {\n  width: 52px;\n  height: 52px;\n  border-color: rgba(0, 212, 255, 0.9);\n  box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);\n  margin-top: -8px;\n  margin-left: -8px;\n}\n\n@media (hover: none) {\n  .dot, .ring { display: none; }\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;AAeA;;;;;;;;;;;;;;AAcA;;;;;;;;;AASA;EACE"}}]
+}

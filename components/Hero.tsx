@@ -107,7 +107,7 @@ export default function Hero() {
               <span>let&apos;s_connect()</span>
             </a>
             <a
-              href="https://www.linkedin.com/in/muhammadazan-39b6a62a8"
+              href="https://www.linkedin.com/in/muhammad-azan-sa1/"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.btnGhost}

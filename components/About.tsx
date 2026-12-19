@@ -96,9 +96,9 @@ export default function About() {
                 <span className={styles.mono}>email</span>
                 <span className={styles.contactVal}>baltiazan93@gmail.com</span>
               </a>
-              <a href="https://www.linkedin.com/in/muhammadazan-39b6a62a8" target="_blank" rel="noreferrer" className={styles.contactLine}>
+              <a href="https://www.linkedin.com/in/muhammad-azan-sa1/" target="_blank" rel="noreferrer" className={styles.contactLine}>
                 <span className={styles.mono}>linkedin</span>
-                <span className={styles.contactVal}>muhammadazan ↗</span>
+                <span className={styles.contactVal}>muhammad-azan-sa1 ↗</span>
               </a>
               <div className={styles.contactLine}>
                 <span className={styles.mono}>location</span>

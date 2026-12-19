@@ -21,7 +21,7 @@
 
 <br/>
 
-**[🌐 Live Demo](https://azancodecraft.vercel.app)** &nbsp;·&nbsp; **[📧 Email Me](mailto:baltiazan93@gmail.com)** &nbsp;·&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/muhammadazan-39b6a62a8)**
+**[🌐 Live Demo](https://azancodecraft.vercel.app)** &nbsp;·&nbsp; **[📧 Email Me](mailto:baltiazan93@gmail.com)** &nbsp;·&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/muhammad-azan-sa1/)** &nbsp;·&nbsp; **[📸 Instagram](https://www.instagram.com/icode.azan/)** &nbsp;·&nbsp; **[💬 WhatsApp](https://wa.me/923212866459)**
 
 </div>
 
@@ -202,7 +202,9 @@ I'm **Muhammad Azan** — a Full Stack Developer and AI/ML Enthusiast from **Kar
 | Platform | Link |
 |---|---|
 | 📧 Email | [baltiazan93@gmail.com](mailto:baltiazan93@gmail.com) |
-| 💼 LinkedIn | [muhammadazan-39b6a62a8](https://www.linkedin.com/in/muhammadazan-39b6a62a8) |
+| 💼 LinkedIn | [muhammad-azan-sa1](https://www.linkedin.com/in/muhammad-azan-sa1/) |
+| 📸 Instagram | [@icode.azan](https://www.instagram.com/icode.azan/) |
+| 💬 WhatsApp | [+923212866459](https://wa.me/923212866459) |
 | 🐙 GitHub | [@azancodecraft](https://github.com/azancodecraft) |
 
 </div>
@@ -346,7 +348,9 @@ I'm **Muhammad Azan** — a Full Stack Developer and AI/ML Enthusiast from **Kar
 | Platform | Link |
 |---|---|
 | 📧 Email | [baltiazan93@gmail.com](mailto:baltiazan93@gmail.com) |
-| 💼 LinkedIn | [muhammadazan-39b6a62a8](https://www.linkedin.com/in/muhammadazan-39b6a62a8) |
+| 💼 LinkedIn | [muhammad-azan-sa1](https://www.linkedin.com/in/muhammad-azan-sa1/) |
+| 📸 Instagram | [@icode.azan](https://www.instagram.com/icode.azan/) |
+| 💬 WhatsApp | [+923212866459](https://wa.me/923212866459) |
 | 🐙 GitHub | [@azancodecraft](https://github.com/azancodecraft) |
 
 </div>

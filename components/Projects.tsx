@@ -1,7 +1,18 @@
 import { useState } from 'react';
 import styles from './Projects.module.css';
 
-const projects = [
+type Project = {
+  id: string;
+  name: string;
+  description: string;
+  tags: string[];
+  status: 'live' | 'building';
+  color: string;
+  githubUrl?: string;
+  liveUrl?: string;
+};
+
+const projects: Project[] = [
   {
     id: '01',
     name: 'MERN Chat App',
@@ -44,11 +55,13 @@ const projects = [
   },
   {
     id: '06',
-    name: 'DevOps Monitoring Dashboard',
-    description: 'Network and server monitoring dashboard with real-time alerts, bandwidth tracking, and SNMP integration for enterprise environments.',
-    tags: ['Node.js', 'SNMP', 'Chart.js', 'WebSockets'],
-    status: 'building',
-    color: '#ff6b35',
+    name: 'Zetta Tech Website',
+    description: 'Website built for a networking company.',
+    tags: ['Networking', 'Web Design', 'Vercel'],
+    status: 'live',
+    color: '#00d4ff',
+    githubUrl: 'https://github.com/MuhammadAzan23/zetta-tech',
+    liveUrl: 'https://zetta-tech.vercel.app/',
   },
 ];
 
@@ -107,7 +120,18 @@ export default function Projects() {
               </div>
 
               <div className={styles.cardFooter}>
-                <span className={styles.viewCode}>view_code() ↗</span>
+                {p.githubUrl ? (
+                  <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" className={styles.viewCode}>
+                    view_code() ↗
+                  </a>
+                ) : (
+                  <span className={styles.viewCode}>view_code() ↗</span>
+                )}
+                {p.liveUrl && (
+                  <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className={styles.viewCode}>
+                    live_demo() ↗
+                  </a>
+                )}
               </div>
 
               <div className={styles.glowCorner} style={{ background: p.color }} />

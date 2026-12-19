@@ -44,7 +44,7 @@ export default function Contact() {
                 </div>
               </a>
               <a
-                href="https://www.linkedin.com/in/muhammadazan-39b6a62a8"
+                href="https://www.linkedin.com/in/muhammad-azan-sa1/"
                 target="_blank"
                 rel="noreferrer"
                 className={styles.linkRow}
@@ -52,16 +52,28 @@ export default function Contact() {
                 <span className={styles.linkIcon}>in</span>
                 <div>
                   <p className={styles.linkLabel}>LinkedIn</p>
-                  <p className={styles.linkVal}>muhammadazan-39b6a62a8 ↗</p>
+                  <p className={styles.linkVal}>muhammad-azan-sa1 ↗</p>
                 </div>
               </a>
-              <div className={styles.linkRow}>
+              <a
+                href="https://www.instagram.com/icode.azan/"
+                target="_blank"
+                rel="noreferrer"
+                className={styles.linkRow}
+              >
                 <span className={styles.linkIcon}>@</span>
                 <div>
-                  <p className={styles.linkLabel}>Social</p>
-                  <p className={styles.linkVal}>@azancodecraft</p>
+                  <p className={styles.linkLabel}>Instagram</p>
+                  <p className={styles.linkVal}>@icode.azan ↗</p>
                 </div>
-              </div>
+              </a>
+              <a href="https://wa.me/923212866459" target="_blank" rel="noreferrer" className={styles.linkRow}>
+                <span className={styles.linkIcon}>WA</span>
+                <div>
+                  <p className={styles.linkLabel}>WhatsApp</p>
+                  <p className={styles.linkVal}>+923212866459 ↗</p>
+                </div>
+              </a>
             </div>
 
             <div className={styles.availability}>
